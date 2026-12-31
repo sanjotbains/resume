@@ -3,46 +3,50 @@
 📧 sanjotbains@gmail.com | 📱 (209) 648-6421 | [LinkedIn](https://linkedin.com/in/sanjot-bains) | [GitHub](https://github.com/sanjotbains)
 
 ## Summary
-**Electrical Engineering graduate** with hands-on expertise in embedded systems, robotics, and electromechanical repair. Combines theoretical training with practical problem-solving skills honed through automotive, fabrication, and autonomous vehicle projects.
+**Electrical Engineering graduate working on battery-electric heavy-duty vehicles.** Diagnoses high-voltage battery, motor control, and CAN bus systems in the field, and built a ROS2 autonomy stack for a 1/10-scale race car. Seeking an engineering role in electric vehicles or robotics.
 
 ## Education
 **University of California, Santa Barbara** (Sept 2019 – June 2025)  
 BS in Electrical Engineering
-- GPA: 2.92 (3.64 last 3 quarters)
 - **Coursework:** Digital Signal Processing, Digital Communications, Embedded Systems
-- **Distinctions:** Admitted as Regents' Scholar, Dean's List Winter 2025
-- 3rd Place, HFA Creativity Contest (Prose), 2025
+- **Distinctions:** Admitted as Regents' Scholar; Dean's List, Winter 2025; 3rd Place, HFA Creativity Contest (Prose), 2025
+
+## Experience
+### Field Service Technician
+**Orange EV** - Turlock, CA (May 2026 – present)
+- Diagnose and repair heavy-duty battery-electric yard tractors in the field, covering high-voltage battery systems, motor controllers, charging hardware, hydraulics, and 12 V controls.
+- Capture and interpret CAN bus (J1939) traces, battery management system logs, and telematics to isolate intermittent electrical and communication faults.
+- Identified a failing high-voltage CAN isolator from bus error patterns; replacement cut error frames from roughly one every 9 seconds to zero in follow-up logging.
+- Document service in Salesforce work orders and complete preventive maintenance inspections.
+
+### Heavy-Duty/Trailer Mechanic
+**Bains Transport, Inc.** - Turlock, CA (2016 – Sept 2023)
+- Diagnosed electrical and mechanical faults in Class 8 trucks, trailers, and heavy equipment using schematics.
+- Troubleshot hydraulic pumps, valves, and actuators, air brakes, ABS, and trailer wiring harnesses.
+- Fabricated and welded (SMAW, GMAW, GTAW) custom parts and equipment modifications.
+
+### Independent Handyman/Repairman
+**Self-Employed** - Turlock, CA (2018 – present)
+- Design and build custom structures in wood and metal, using manual and CNC machine tools.
+- Repair residential electrical systems, appliances, and HVAC; prepare schematics and file for permits.
+
+### Board Member
+**Sikh Student Association** - Santa Barbara, CA (Sept 2023 – June 2025)
+- Organized annual *Langar* community kitchen event for 200+ attendees, coordinating food, transport, and budget.
 
 ## Projects
 ### Senior Capstone Project: Autonomous Racing
 [github.com/ray-quasar](https://github.com/ray-quasar)
-- **Software Architecture:** Designed and implemented complete ROS2-based autonomous racing stack for F1TENTH platform, featuring real-time LiDAR processing, dynamic speed profiling, and safety-critical control systems
-- **Advanced Perception & Planning:** Developed novel disparity extender algorithm using vectorized NumPy operations, enabling high-performance obstacle detection and path planning with parametric speed control for racing conditions
-- **Human-Machine Interface Design:** Built comprehensive teleoperation and testing framework with game controller integration, real-time visualization tools, and configurable safety systems for autonomous vehicle development
+- Designed and implemented a ROS2 autonomous racing stack for the F1TENTH platform, with real-time LiDAR processing, dynamic speed profiling, and safety-critical control.
+- Developed a disparity extender algorithm in vectorized NumPy for obstacle detection and path planning, with parametric speed control for racing conditions.
+- Built a teleoperation and test framework with game controller input, real-time visualization, and configurable safety systems.
 
-## Experience
-### Heavy-Duty/Trailer Mechanic
-**Bains Transport, Inc.** - Turlock, CA (2016 – Sept 2023)
-- Diagnosed and repaired electrical/mechanical failures in heavy machinery (e.g., tractors, forklifts) using electrical and instrument diagrams. Direct applications to Field Engineering positions.
-- Fabricated and welded (SMAW, GMAW, GTAW) custom parts for equipment modifications
-- Troubleshot hydraulic and pneumatic systems, demonstrating strong analytical skills and technical competence.
-- Direct applications to field engineering positions.
+### Switching Power Supply Failure Analysis
+Personal project
+- Traced repeated power factor correction MOSFET failures in a monitor power supply to a boost diode that had failed open.
 
-### Independent Handyman/Repairman
-**Self-Employed** - Turlock, CA (2018 – present)
-- Designed and built custom structures (e.g., sheds, racks, cabinetry) using carpentry and metalworking skills
-- Repaired household electrical systems (e.g., wiring, outlets) and appliances
-- Created architectural schematics, filed for building and electrical permits
-
-### Board Member
-**Sikh Student Association** - Santa Barbara, CA (Sept 2023 – June 2025)
-- Led biweekly meetings discussing Sikh theological and philosophical topics, facilitated inclusive discussions.
-- Organized yearly Langar community kitchen event, coordinating transport, budgets, and food distribution
-- Coordinated with national organization United Sikh Movement to develop leadership skills and train new members.
-
-## Technologies and Skills
-- **Languages:** Python, MATLAB, C/C++
-- **Technologies:** ROS2, AutoCAD, Fusion, Vitis, Ollama, LaTeX, `git` based version control
-- **Mechanical Systems:** Hydraulics, pneumatics, machining, welding (SMAW/GTAW/GMAW), fabrication
-- **Electrical:** PCB design, wiring, soldering, motor controls
-- **Tools:** Oscilloscopes, multimeters, 3D printing, machining (manual/CNC), hand/power tools
+## Skills and Technologies
+- **Programming:** Python (NumPy), C/C++, MATLAB/Octave, ROS2, Git, Linux
+- **Electrical:** High-voltage battery and BMS diagnostics, CAN bus/J1939 (PCAN-Explorer), motor controllers and encoders, PCB design (KiCad), wiring and harness repair, soldering, oscilloscopes, multimeters
+- **Mechanical:** Hydraulics, pneumatics, manual/CNC machining, SMAW/GTAW/GMAW welding, 3D printing
+- **Software:** AutoCAD, Fusion, Vitis, Ollama, LaTeX
